@@ -1,0 +1,34 @@
+{
+ "region": "대전 중구",
+ "nameEn": "Chungnam National University Bowoon Campus",
+ "added": "2026-11-01T02:27",
+ "rank": 252,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "DST",
+   "campus": "대전과학기술대학교",
+   "km": 3.7
+  },
+  {
+   "code": "WSU",
+   "campus": "우송대학교 서캠퍼스",
+   "km": 3.8
+  },
+  {
+   "code": "PCU",
+   "campus": "배재대학교",
+   "km": 4.2
+  },
+  {
+   "code": "WSU-EAST",
+   "campus": "우송대학교 동캠퍼스",
+   "km": 4.2
+  },
+  {
+   "code": "HNU",
+   "campus": "한남대학교",
+   "km": 4.4
+  }
+ ]
+}
